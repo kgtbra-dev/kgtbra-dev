@@ -18,7 +18,7 @@
 - 🌱 Estudando e evoluindo todos os dias no desenvolvimento web
 - 🔭 Construindo projetos com **JavaScript** e **Node.js**
 - 💬 Pergunte-me sobre: front-end, back-end e banco de dados
-- ⚡ Curiosidade: *se funcionou de primeira, desconfie* 😅
+- ⚡ Curiosidade: *Se der erro, na segunda vez é mais rápido* 😅
  
 ---
  
